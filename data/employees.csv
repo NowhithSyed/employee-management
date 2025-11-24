@@ -1,0 +1,6 @@
+emp_id,name,role,salary,department,join_date
+101,Nowhith,Employee,50000.0,IT,2025-11-24
+102,Ramesh,Manager,70000.0,IT,2025-11-05
+103,Syed,Intern,10000.0,IT,2025-11-10
+231,neha,Intern,9000.0,IT,2025-11-24
+486,Hania,Manager,80000.0,HR,2025-11-24
