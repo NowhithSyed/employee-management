@@ -123,19 +123,7 @@ Manager → salary + bonus
 
 Intern → base salary
 
-🔮 Future Improvements (Optional)
 
-SQLite database instead of CSV
-
-Flask or FastAPI web interface
-
-User authentication
-
-Logging system
-
-GUI app using Tkinter or PyQt
-
-If you want any of these upgrades, ask and I’ll generate the code for you.
 
 👤 Author
 
